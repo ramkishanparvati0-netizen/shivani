@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivani - Your Personal Assistant</title>
+    <meta name="description" content="Shivani - Your Hindi voice assistant with GF-like personality">
+    <meta name="theme-color" content="#ff4081">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icons/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- PWA meta tags -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <!-- Main Interface -->
+    <div class="container">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="mic-status">
+                <span id="mic-icon">🎤</span>
+                <span id="status-text">Listening for "Hey Shivani"...</span>
+            </div>
+            <div class="battery">100%</div>
+        </div>
+
+        <!-- Avatar/Profile -->
+        <div class="avatar-section">
+            <div class="avatar" id="avatar">
+                👩
+            </div>
+            <h1 class="app-name">Shivani</h1>
+            <p class="tagline">Aapki personal assistant</p>
+        </div>
+
+        <!-- Conversation Display -->
+        <div class="conversation" id="conversation">
+            <div class="message shivani-message">
+                <div class="bubble">Namaste Rajesh! 🌸 Main Shivani hoon. Aap kaise ho?</div>
+            </div>
+        </div>
+
+        <!-- Voice Controls -->
+        <div class="controls">
+            <button id="listen-btn" class="mic-btn">
+                <span class="mic-icon">🎤</span>
+                <span class="mic-text">Bolna Start Karein</span>
+            </button>
+            
+            <div class="quick-actions">
+                <button class="quick-btn" data-command="weather">
+                    🌤️ Weather
+                </button>
+                <button class="quick-btn" data-command="news">
+                    📰 News
+                </button>
+                <button class="quick-btn" data-command="joke">
+                    😄 Joke
+                </button>
+            </div>
+        </div>
+
+        <!-- Settings Panel (Hidden) -->
+        <div class="settings" id="settings">
+            <h3>⚙️ Settings</h3>
+            <label>
+                <input type="checkbox" id="always-listen"> Always Listen for "Hey Shivani"
+            </label>
+            <label>
+                <input type="checkbox" id="notifications"> Enable Notifications
+            </label>
+            <label>
+                <input type="checkbox" id="remember-prefs"> Remember Preferences
+            </label>
+            <button id="close-settings">Close</button>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="wake-sound" src="sounds/wake.mp3" preload="auto"></audio>
+    <audio id="response-sound" src="sounds/response.mp3" preload="auto"></audio>
+
+    <!-- Scripts -->
+    <script src="js/voice.js"></script>
+    <script src="js/knowledge.js"></script>
+    <script src="js/personality.js"></script>
+    <script src="js/commands.js"></script>
+    <script src="js/background.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/offline-data.js"></script>
+</body>
+</html>

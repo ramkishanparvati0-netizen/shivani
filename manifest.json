@@ -1,0 +1,76 @@
+{
+    "name": "Shivani Assistant",
+    "short_name": "Shivani",
+    "description": "Your personal Hindi voice assistant with GF-like personality",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ff6b8b",
+    "theme_color": "#ff4081",
+    "orientation": "portrait",
+    "scope": "/",
+    "icons": [
+        {
+            "src": "icons/icon-72.png",
+            "sizes": "72x72",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/icon-96.png",
+            "sizes": "96x96",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/icon-128.png",
+            "sizes": "128x128",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/icon-144.png",
+            "sizes": "144x144",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/icon-152.png",
+            "sizes": "152x152",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/icon-384.png",
+            "sizes": "384x384",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "screenshots/mobile1.png",
+            "sizes": "720x1280",
+            "type": "image/png"
+        }
+    ],
+    "related_applications": [],
+    "prefer_related_applications": false,
+    "shortcuts": [
+        {
+            "name": "Ask Shivani",
+            "short_name": "Ask",
+            "description": "Quick voice command",
+            "url": "/?voice=true"
+        },
+        {
+            "name": "Weather Update",
+            "short_name": "Weather",
+            "description": "Check today's weather",
+            "url": "/?command=weather"
+        }
+    ]
+}
